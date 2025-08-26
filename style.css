@@ -1,0 +1,259 @@
+body{
+    font-family: "Montserrat", sans-serif;
+    padding: 0px;
+    margin: 0px;
+    background-color: rgb(8, 12, 32);
+}
+header .header-container{
+    width: 100%;
+    margin: 0px auto;
+    background-color: rgb(8, 12, 32);
+}
+header .header-container .logo{
+    width: 80%;
+    margin: 0px auto;
+    padding: 20px 0px;
+}
+main{
+    width: 100%;
+    background-color: rgb(8, 12, 32);
+}
+main .hero-section{
+    width: 100%;
+    
+}
+main .hero-section .container{
+    max-width: 100%;   
+}
+main .hero-section .container .col-lg-3{
+    padding: 0px;
+    width: 20%;
+}
+main .hero-section .container .col-lg-3 img{
+    width: 100%;
+}
+main .hero-section .container .col-lg-6{
+    width: 60%;
+    margin: 0px auto;
+    text-align: center;
+    align-self: center;
+    background-image: url(images/bg-hero-squiggle.svg);
+    background-repeat: repeat;
+    background-size: contain;
+}
+main .hero-section .container .hero-content{
+    width: 80%;
+    margin: 0px auto;
+}
+main .hero-section .container .hero-content .content-header{
+    margin-bottom: 80px;
+}
+main .hero-section .container .hero-content .content-header h1{
+    color: white;
+}
+main .hero-section .container .hero-content .content-header h1 span{
+    color: rgb(9, 152, 224);
+}
+main .hero-section .container .hero-content .content-header p{
+    margin-bottom: 30px;
+    color: rgb(72, 72, 72);
+}
+main .second-section .second-content {
+    width: 80%;
+    margin: 0px auto;
+    margin-top: 100px;
+    padding: 30px;
+}
+main .second-section .second-content #freedom, #anywhere {
+    margin-top: 50px;
+}
+main .second-section .second-content .col-lg-3 img {
+    width: 100px;
+    height: 100px;
+    padding: 20px;
+    background-color:rgb(10, 63, 105);
+    border-radius: 20px;
+}
+main .second-section .second-content .col-lg-3 h4 {
+    color: white;
+    margin-top: 20px;
+    font-size: 16px;
+}
+main .pricing-section{
+    width: 70%;
+    margin: 0px auto;
+    margin-top: 50px;
+}
+main .pricing-section .pricing-plans{
+    margin: 0px auto;
+    margin-bottom: 60px;
+    width: 50%;
+    text-align: center;
+}
+main .pricing-section .pricing-plans h3{
+    color: white;
+}
+main .pricing-section .two-boxes {
+    margin: 0px auto;
+    width: 80%;
+    position: relative;
+}
+main .pricing-section .two-boxes .col-lg-6{
+    align-self: center;
+}
+main .pricing-section .two-boxes .col-lg-6 h4{
+    font-size: 16px;
+    font-weight: 800;
+}
+main .pricing-section .two-boxes .col-lg-6 h3{
+    font-weight: 800;
+}
+main .pricing-section .two-boxes .price {
+    padding: 20px;
+    border-radius: 10px;
+}
+main .pricing-section .two-boxes .icon-img img{
+    width: 100%;
+}
+main .pricing-section .two-boxes .icon-img {
+    position: absolute;
+    top: -38px;
+}
+main .pricing-section .two-boxes #free {
+    background-color: rgb(23, 26, 98);
+    color: white;
+}
+main .pricing-section .two-boxes #paid {
+    background-color: aqua;
+    padding:30px 20px ;
+}
+main .pricing-section .two-boxes #paid h3 span {
+    font-size: 16px;
+}
+main .pricing-section .two-boxes ul{
+    list-style-type: none;
+    padding: 0px;
+}
+main .last-section{
+    background-image: url(images/bg-footer-squiggle.svg);
+    background-repeat: no-repeat;
+    background-size: cover;
+    padding-bottom: 100px;
+}
+main .last-section .section-content{
+    width: 50%;
+    margin: 0px auto;
+    margin-top: 80px;
+    text-align: center;
+}
+main .last-section .section-content .notified{
+    width: 70%;
+    display: flex;
+    justify-content: space-between;
+    margin: 0px auto;
+}
+main .last-section h4{
+    color: white;
+}
+main .last-section input[type=email]{
+    border-radius: 30px;
+    padding: 10px;
+    width: 65%;
+    background-color: rgb(23, 26, 98);
+    border: none;
+}
+main .last-section button{
+    background-color: aqua;
+    border-radius: 30px;
+    padding: 10px;
+    width: 30%;
+}
+main .last-section button:hover{
+    transform: scale(1.1);
+}
+
+
+/* RESPONSIVENESS */
+@media (min-width:992px){
+    main .hero-section #mobile{
+        display: none;
+    }
+}
+@media (max-width:992px){
+    main .hero-section .right-side{
+        display: none;
+    }
+    main .hero-section .container .col-lg-3{
+        padding: 0px;
+        width: 50%;
+    }
+    main .hero-section .right-mobile{
+        padding: 0px;
+    }
+    main .hero-section .right-mobile img{
+        width: 100%;
+    }
+    main .hero-section .container .col-lg-6{
+        padding: 0px;
+        width: 90%;
+        background-image: none;
+    }
+    main .hero-section .container .hero-content{
+        width: 100%;
+        margin: 0px auto;
+        margin-top: 30px;
+    }
+    main .hero-section .container .hero-content .content-header{
+        margin-bottom: 30px;
+    }
+    main .second-section .second-content {
+        width: 100%;
+        margin: 0px auto;
+        text-align: center;
+        padding: 30px;
+    }
+    main .pricing-section{
+        width: 90%;
+        margin: 0px auto;
+        margin-top: 30px;
+    }
+    main .pricing-section .pricing-plans{
+        margin: 0px auto;
+        margin-bottom: 60px;
+        width: 100%;
+        text-align: center;
+    }
+    main .pricing-section .two-boxes {
+        width: 90%;
+        position: static;
+    }
+    main .pricing-section .two-boxes .col-lg-6{
+        position: relative;
+        padding: 0px;
+    }
+    main .pricing-section .two-boxes #paid {
+        margin-top: 60px;
+    }
+    main .pricing-section .two-boxes #paid .icon-img {
+        top: 10px;
+    }
+    main .last-section{
+        background-image: none;
+    }
+    main .last-section .section-content{
+        width: 90%;
+    }
+    main .last-section .section-content .notified{
+        width: 100%;
+        display: flex;
+        flex-direction: column;
+    }
+    main .last-section input[type=email]{
+        width: 100%;
+    }
+    main .last-section button{
+        margin: 0px auto;
+        margin-top: 20px;
+        width: 90%;   
+    }
+}
